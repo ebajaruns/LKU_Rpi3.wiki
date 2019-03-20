@@ -4,6 +4,6 @@ Welcome to the LKU_Rpi3 wiki!
 
 Salieciet bildītes 👍 
 
-![](         LKU_Rpi3/aseti/makva 2 done00003.jpg       )
+![](https://github.com/ebajaruns/LKU_Rpi3/blob/master/aseti/makva%202%20done00003.jpg)
 
 
