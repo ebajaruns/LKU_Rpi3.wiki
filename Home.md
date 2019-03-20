@@ -4,6 +4,6 @@ Welcome to the LKU_Rpi3 wiki!
 
 Salieciet bildītes 👍 
 
-![KOSMOSS](https://1drv.ms/u/s!Avw9M-GeV5_DgP23HVeH-d2xWAyUmVo)
+![](         LKU_Rpi3/aseti/makva 2 done00003.jpg       )
 
 
